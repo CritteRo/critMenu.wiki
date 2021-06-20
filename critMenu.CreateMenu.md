@@ -1,4 +1,4 @@
-# critMenu.CreateMenu()
+# critMenu.CreateMenu
 
 ## Usage:
 `TriggerEvent('critMenu.CreateMenu', _menuID, _menuTitle, _menuDesc, _selectText, _upText, _downText, _quitText)`
@@ -12,7 +12,7 @@
 
 ## Screenshot:
 
-![critMenu.CreateMenu() example screenshot](https://i.gyazo.com/5b8f7612d468a3f4c3ae5d285ecebfc4.jpg)
+![critMenu.CreateMenu example screenshot](https://i.gyazo.com/5b8f7612d468a3f4c3ae5d285ecebfc4.jpg)
 
 ## Notes:
 
