@@ -1,4 +1,4 @@
-# critMenu.AddButton
+# critMenu.ShowMenu
 
 ## Usage:
 
