@@ -2,17 +2,17 @@
 
 ## Usage:
 
-`TriggerEvent('critMenu.AddButton', _menuID, _buttonTriggerId, _buttonText, _buttonRightText, _buttonStrikeThroughText, _buttonDescription, _buttonEventHandler)`
+`TriggerEvent('critMenu.AddButton', _menuID, _buttonID, _buttonText, _buttonRightText, _buttonStrikeThroughText, _buttonDescription, _buttonEventHandler)`
 
 ## Params:
 
 * `_menuID` :: Menu ID where you want to add the button. String.
-* `_buttonTriggerId` :: This is the button ID that will be sent along side _menuID, when selecting the button. String.
+* `_buttonID` :: This is the button ID that will be sent along side _menuID, when selecting the button. String.
 * `_buttonText` :: Left-side text of the button.
 * `_buttonRightText` :: Right-side text.
 * `_buttonStrikeThroughText` :: This text will appear on the left side of _buttonRightText, in red, with a red line crossing it.
 * `_buttonDescription` :: Button tooltip.
-* `_buttonEventHandler` :: This is a client-side event. It will be triggered once you select the button. It will send _menuID and _buttonTriggerId as params.
+* `_buttonEventHandler` :: This is a client-side event. It will be triggered once you select the button. It will send _menuID and _buttonID as params.
 
 ## Screenshot:
 
@@ -38,4 +38,4 @@ end)`
 
 ## Notes:
 
-* Buttons can trigger the same event, since you also get the _buttonTriggerId param when activating that event.
+* Buttons can trigger the same event, since you also get the _buttonID param when activating that event.
