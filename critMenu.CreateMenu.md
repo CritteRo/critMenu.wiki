@@ -17,5 +17,5 @@
 ## Notes:
 
 * Whenever you want to add/modify/remove buttons from a menu, _menuID will be used to reference that button.
-* You can use `critMenu.ShowMenu(_menuID)` event to show the menu. Should NOT run in a loop.
+* You can use `critMenu.ShowMenu` event to show the menu. Should NOT run in a loop.
 * Only one menu can be shown at a time. 
