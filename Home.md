@@ -1,9 +1,7 @@
 # critMenu - A scaleform-based FiveM menu framework.
 
 ## About
-critMenu is a very lightweight (0.04ms when used) menu framework for FiveM, made using the orbital cannon menu scaleform.
+Welcome to the wiki! This is (hopefully) the best place to be for critMenu documentation. Every event API has it's own page. Feel free to check them out in the side-bar.
 
-## Features
-* Event-based menu creation and modification
-* Selecting a button will trigger a configurable client-side event with the menuID and buttonID parameters, that you can use in your scripts.
-* Clean look (for me, at least).
+## Changelog.
+* Nothing here... for now.
