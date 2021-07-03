@@ -5,8 +5,8 @@ Welcome to the wiki! This is (hopefully) the best place to be for critMenu docum
 
 ## Changelog.
 
-**Update 03 Jul 2021**
-Added TOS menu type. It uses the TOS portion of "ONLINE_POLICIES" scaleform. Is neat. Looks neat. And I like it :).
+**Update 03 Jul 2021**  
+Added TOS menu type. It uses the TOS portion of "ONLINE_POLICIES" scaleform. It's neat. Looks neat. And I like it :).
 * Added `critMenu.CreateTosMenu` event.
 * Added `critMenu.Check.TosAccepted` trigger.
 * Added `critMenu.Check.TosDenied` trigger.
