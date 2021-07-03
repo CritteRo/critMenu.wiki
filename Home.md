@@ -11,6 +11,7 @@ Added TOS menu type. It uses the TOS portion of "ONLINE_POLICIES" scaleform. It'
 * Added `critMenu.Check.TosAccepted` trigger.
 * Added `critMenu.Check.TosDenied` trigger.
 
+***
 
 **Update 25 Jun 2021**
 * Added `critMenu.Check.ButtonWasUsed` trigger. You can add client-side event handlers that will trigger every time a button is used / selected.
